@@ -17,3 +17,4 @@ print("Bluetooth Speaker:", speaker)
 
 print("Total Amount:", total)
 print("thank you for shopping")
+print("welcome to shopping")
