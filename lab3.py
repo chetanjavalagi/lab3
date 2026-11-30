@@ -16,3 +16,4 @@ print("Smartwatch:", smartwatch)
 print("Bluetooth Speaker:", speaker)
 
 print("Total Amount:", total)
+print("new feature added succesfully")
